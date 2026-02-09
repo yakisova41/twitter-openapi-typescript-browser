@@ -1,6 +1,6 @@
 # twitter-openapi-typescript (browser)
 
-[twitter-openapi-typescript](./twitter-openapi-typescript) を Chrome ブラウザで動くようにしたフォークです。
+[twitter-openapi-typescript](https://github.com/fa0311/twitter-openapi-typescript) を Chrome ブラウザで動くようにしたフォークです。
 
 [issues](https://github.com/fa0311/twitter-openapi-typescript/issues) / [discussions](https://github.com/fa0311/twitter-openapi/discussions)
 
